@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HTML Form with All Input Types</title>
+</head>
+
+<body style="background-color:lightcyan;">
+
+<h2>HTML Form with All Form Tags & Input Types</h2>
+
+<form method="get">
+
+    <fieldset>
+        <legend>Basic Inputs</legend>
+
+        <label>Text :</label>
+        <input type="text" placeholder="Enter Name">
+        <br><br>
+
+        <label>Password :</label>
+        <input type="password">
+        <br><br>
+
+        <label>Email :</label>
+        <input type="email">
+        <br><br>
+
+        <label>Number :</label>
+        <input type="number">
+        <br><br>
+
+        <label>Telephone :</label>
+        <input type="tel">
+        <br><br>
+
+        <label>URL :</label>
+        <input type="url">
+        <br><br>
+
+        <label>Search :</label>
+        <input type="search">
+
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+
+        <legend>Date and Time</legend>
+
+        <label>Date :</label>
+        <input type="date">
+        <br><br>
+
+        <label>Time :</label>
+        <input type="time">
+        <br><br>
+
+        <label>Date Time :</label>
+        <input type="datetime-local">
+        <br><br>
+
+        <label>Month :</label>
+        <input type="month">
+        <br><br>
+
+        <label>Week :</label>
+        <input type="week">
+
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+
+        <legend>Selection Controls</legend>
+
+        <label>Gender :</label>
+
+        <input type="radio" name="gender">Male
+        <input type="radio" name="gender">Female
+        <input type="radio" name="gender">Other
+
+        <br><br>
+
+        <label>Skills :</label>
+
+        <input type="checkbox">HTML
+        <input type="checkbox">CSS
+        <input type="checkbox">JavaScript
+
+        <br><br>
+
+        <label>Rating :</label>
+
+        <input type="range" min="1" max="5">
+
+        <br><br>
+
+        <label>Favourite Color :</label>
+
+        <input type="color">
+
+        <br><br>
+
+        <label>Upload Resume :</label>
+
+        <input type="file">
+
+        <br><br>
+
+        <label>Hidden :</label>
+
+        <input type="hidden" value="123">
+
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+
+        <legend>Comments</legend>
+
+        <label>Address :</label><br>
+
+        <textarea rows="5" cols="40"></textarea>
+
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+
+        <legend>Select Options</legend>
+
+        <label>Country :</label>
+
+        <select>
+            <option>India</option>
+            <option>USA</option>
+            <option>UK</option>
+            <option>Canada</option>
+        </select>
+
+        <br><br>
+
+        <label>Multiple Select :</label>
+
+        <select multiple>
+
+            <option>Python</option>
+            <option>Java</option>
+            <option>C++</option>
+            <option>JavaScript</option>
+
+        </select>
+
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+
+        <legend>Datalist Example</legend>
+
+        <label>Choose Browser :</label>
+
+        <input list="browser">
+
+        <datalist id="browser">
+
+            <option value="Chrome">
+            <option value="Edge">
+            <option value="Firefox">
+            <option value="Safari">
+
+        </datalist>
+
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+
+        <legend>Progress & Meter</legend>
+
+        <label>Progress :</label>
+
+        <progress value="60" max="100"></progress>
+
+        <br><br>
+
+        <label>Meter :</label>
+
+        <meter value="40" min="0" max="100"></meter>
+
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+
+        <legend>Output Example</legend>
+
+        <input type="number" value="10">
+
+        +
+
+        <input type="number" value="20">
+
+        =
+
+        <output>30</output>
+
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+
+        <legend>Image Button</legend>
+
+        <input type="image"
+               src="./media/nature.webp"
+               alt="Submit"
+               width="150">
+
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+
+        <legend>Buttons</legend>
+
+        <button type="submit">Submit</button>
+
+        <button type="reset">Reset</button>
+
+        <input type="button" value="Click Me">
+
+        <button>Normal Button</button>
+
+        <input type="submit" value="Submit Button">
+
+    </fieldset>
+
+</form>
+
+</body>
+</html>
